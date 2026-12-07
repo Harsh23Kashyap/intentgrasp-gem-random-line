@@ -1,0 +1,13 @@
+{
+ "ran": true,
+ "command": "cd ../../toolkit && python3 -m prt heavy -- ./environment/.venv/bin/python ./scripts/launch_primary.py primary-1",
+ "started": "2026-12-01T22:21:48Z",
+ "finished": "2026-12-01T22:23:27Z",
+ "exit_code": 0,
+ "outputs": [
+  "results/primary-1/primary.json",
+  "results/primary-1/progress.jsonl",
+  "results/primary-1.receipt.json.gz"
+ ],
+ "receipts": 1
+}

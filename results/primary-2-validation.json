@@ -1,0 +1,437 @@
+{
+ "validator": "validate/validate_primary.py",
+ "inputs": {
+  "results/primary-2/primary.json": "35843c70500d6e35a1413ce3dbe9488d2ed65bcf8c2b643cd695af024a2e6c15",
+  "src/gem_table_scores.json": "50425ad5b914e712127be1a2e2246ee0ebbfe8e702ab60af35408ff1c9327b12",
+  "results/freeze.json": "4be810ae97c13e86bb2a4aeb6573c6958a5a3fa85552bcfbfa5ef7f4d1094a95",
+  "PROTOCOL.md": "4ca169d21a90e2d34168101b54a5c77988475208f50c3bc0dbdeb8e5c336ae07",
+  "cache/datasets/intentgrasp/gem-test.jsonl": "a24caae1da00acfaa0a6379c379deff91feaf5d37e35cc511444d0639218e5ef",
+  "cache/datasets/intentgrasp/all-test.jsonl": "2806bcaef4fc0f13e919b8f10502401ce31d28a368193509c820338fd19dd6ad"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "hash gem-test.jsonl",
+   "ok": true,
+   "detail": "a24caae1da00acfaa0a6379c379deff91feaf5d37e35cc511444d0639218e5ef"
+  },
+  {
+   "name": "count gem-test.jsonl",
+   "ok": true,
+   "detail": "470 of 470"
+  },
+  {
+   "name": "unique ids gem-test.jsonl",
+   "ok": true,
+   "detail": "470 unique of 470"
+  },
+  {
+   "name": "split is test gem-test.jsonl",
+   "ok": true,
+   "detail": "id middle field"
+  },
+  {
+   "name": "gold indices in range gem-test.jsonl",
+   "ok": true,
+   "detail": "0 of 470 rows have a gold index >= number of options"
+  },
+  {
+   "name": "answer_intent matches answer_index gem-test.jsonl",
+   "ok": true,
+   "detail": "0 of 470 rows differ"
+  },
+  {
+   "name": "hash all-test.jsonl",
+   "ok": true,
+   "detail": "2806bcaef4fc0f13e919b8f10502401ce31d28a368193509c820338fd19dd6ad"
+  },
+  {
+   "name": "count all-test.jsonl",
+   "ok": true,
+   "detail": "12909 of 12909"
+  },
+  {
+   "name": "unique ids all-test.jsonl",
+   "ok": true,
+   "detail": "12909 unique of 12909"
+  },
+  {
+   "name": "split is test all-test.jsonl",
+   "ok": true,
+   "detail": "id middle field"
+  },
+  {
+   "name": "gold indices in range all-test.jsonl",
+   "ok": true,
+   "detail": "49 of 12909 rows have a gold index >= number of options, e.g. ['dyndst--test--53', 'dyndst--test--81', 'dyndst--test--93']"
+  },
+  {
+   "name": "answer_intent matches answer_index all-test.jsonl",
+   "ok": true,
+   "detail": "53 of 12909 rows differ, e.g. ['dyndst--test--89', 'dyndst--test--141', 'dyndst--test--171']"
+  },
+  {
+   "name": "Gem Set ids are a subset of All Set ids",
+   "ok": true,
+   "detail": "470 of 470 found"
+  },
+  {
+   "name": "table hash matches seal",
+   "ok": true,
+   "detail": "src/gem_table_scores.json against results/freeze.json"
+  },
+  {
+   "name": "table has 20 models with 4 runs",
+   "ok": true,
+   "detail": "20 models"
+  },
+  {
+   "name": "table run labels",
+   "ok": true,
+   "detail": "['no shuffle', 'shuffle-7', 'shuffle-42', 'shuffle-365']"
+  },
+  {
+   "name": "gem_stats.n",
+   "ok": true,
+   "detail": "recomputed 470"
+  },
+  {
+   "name": "gem_stats.mean_options",
+   "ok": true,
+   "detail": "recomputed 7.14468085106383"
+  },
+  {
+   "name": "gem_stats.mean_answers",
+   "ok": true,
+   "detail": "recomputed 1.0085106382978724"
+  },
+  {
+   "name": "gem_stats.share_single_answer",
+   "ok": true,
+   "detail": "recomputed 0.9914893617021276"
+  },
+  {
+   "name": "gem_stats.share_answer_includes_A",
+   "ok": true,
+   "detail": "recomputed 0.2"
+  },
+  {
+   "name": "all_stats.n",
+   "ok": true,
+   "detail": "recomputed 12909"
+  },
+  {
+   "name": "all_stats.mean_options",
+   "ok": true,
+   "detail": "recomputed 8.080021690293593"
+  },
+  {
+   "name": "all_stats.mean_answers",
+   "ok": true,
+   "detail": "recomputed 1.3059106050042606"
+  },
+  {
+   "name": "all_stats.share_single_answer",
+   "ok": true,
+   "detail": "recomputed 0.7850336974204044"
+  },
+  {
+   "name": "all_stats.share_answer_includes_A",
+   "ok": true,
+   "detail": "recomputed 0.21132543186923852"
+  },
+  {
+   "name": "gem_closed_form_single",
+   "ok": true,
+   "detail": "recomputed 16.872509287402902"
+  },
+  {
+   "name": "all_closed_form_single",
+   "ok": true,
+   "detail": "recomputed 15.177382089768797"
+  },
+  {
+   "name": "primary endpoint",
+   "ok": true,
+   "detail": "recomputed 1.672509287402903"
+  },
+  {
+   "name": "mean 1/u single-answer gem",
+   "ok": true,
+   "detail": "recomputed 16.826589004700594"
+  },
+  {
+   "name": "mean 1/u single-answer all",
+   "ok": true,
+   "detail": "recomputed 14.963771180467448"
+  },
+  {
+   "name": "single reps and seed",
+   "ok": true,
+   "detail": "6000, 7101"
+  },
+  {
+   "name": "single se equals pass_sd / sqrt(reps)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "single simulated mean within 3 SE of exact value",
+   "ok": true,
+   "detail": "exact 16.872509287402902, z -0.44"
+  },
+  {
+   "name": "k_oracle reps and seed",
+   "ok": true,
+   "detail": "2000, 7102"
+  },
+  {
+   "name": "k_oracle se equals pass_sd / sqrt(reps)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "k_oracle simulated mean within 3 SE of exact value",
+   "ok": true,
+   "detail": "exact 16.96707193515704, z 0.09"
+  },
+  {
+   "name": "bernoulli_half reps and seed",
+   "ok": true,
+   "detail": "2000, 7103"
+  },
+  {
+   "name": "bernoulli_half se equals pass_sd / sqrt(reps)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "bernoulli_half simulated mean within 3 SE of exact value",
+   "ok": true,
+   "detail": "exact 22.958407330332307, z 2.01"
+  },
+  {
+   "name": "mechanism z",
+   "ok": true,
+   "detail": "recomputed -0.4357176597013781"
+  },
+  {
+   "name": "mechanism pass label",
+   "ok": true,
+   "detail": "|z| 0.436"
+  },
+  {
+   "name": "independent simulation agrees",
+   "ok": true,
+   "detail": "own mean 16.8688 SE 0.0546, z -0.10"
+  },
+  {
+   "name": "below_paper_line membership and order",
+   "ok": true,
+   "detail": "avg: 17 of 20, no shuffle: 17 of 20, shuffle-7: 17 of 20, shuffle-42: 17 of 20, shuffle-365: 17 of 20"
+  },
+  {
+   "name": "below_gem_line membership and order",
+   "ok": true,
+   "detail": "avg: 18 of 20, no shuffle: 18 of 20, shuffle-7: 18 of 20, shuffle-42: 17 of 20, shuffle-365: 18 of 20"
+  },
+  {
+   "name": "margin GPT-5.4",
+   "ok": true,
+   "detail": "margin -5.163, sd 0.828"
+  },
+  {
+   "name": "margin GPT-5.4-mini",
+   "ok": true,
+   "detail": "margin -9.793, sd 1.028"
+  },
+  {
+   "name": "margin GPT-5.4-nano",
+   "ok": true,
+   "detail": "margin -8.193, sd 0.216"
+  },
+  {
+   "name": "margin Gemini-3.1-Pro",
+   "ok": true,
+   "detail": "margin 4.637, sd 0.709"
+  },
+  {
+   "name": "margin Gemini-3-Flash",
+   "ok": true,
+   "detail": "margin 7.797, sd 0.612"
+  },
+  {
+   "name": "margin Gemini-3.1-Flash-Lite",
+   "ok": true,
+   "detail": "margin -5.103, sd 0.236"
+  },
+  {
+   "name": "margin Claude-Opus-4.7",
+   "ok": true,
+   "detail": "margin -0.323, sd 0.992"
+  },
+  {
+   "name": "margin Claude-Sonnet-4.6",
+   "ok": true,
+   "detail": "margin -5.963, sd 2.182"
+  },
+  {
+   "name": "margin Claude-Haiku-4.5",
+   "ok": true,
+   "detail": "margin -11.113, sd 1.124"
+  },
+  {
+   "name": "margin Llama3-70B",
+   "ok": true,
+   "detail": "margin -12.773, sd 2.752"
+  },
+  {
+   "name": "margin Llama3-8B",
+   "ok": true,
+   "detail": "margin -12.633, sd 0.743"
+  },
+  {
+   "name": "margin Llama3-3B",
+   "ok": true,
+   "detail": "margin -12.693, sd 1.214"
+  },
+  {
+   "name": "margin Qwen3-32B",
+   "ok": true,
+   "detail": "margin -13.043, sd 1.863"
+  },
+  {
+   "name": "margin Qwen3-8B",
+   "ok": true,
+   "detail": "margin -10.313, sd 2.080"
+  },
+  {
+   "name": "margin Qwen3-4B",
+   "ok": true,
+   "detail": "margin -10.743, sd 1.228"
+  },
+  {
+   "name": "margin Olmo3-32B",
+   "ok": true,
+   "detail": "margin -13.113, sd 2.404"
+  },
+  {
+   "name": "margin Olmo3-7B",
+   "ok": true,
+   "detail": "margin -11.513, sd 3.568"
+  },
+  {
+   "name": "margin Gemma4-31B",
+   "ok": true,
+   "detail": "margin -13.923, sd 1.640"
+  },
+  {
+   "name": "margin Gemma4-E4B",
+   "ok": true,
+   "detail": "margin -14.123, sd 1.678"
+  },
+  {
+   "name": "margin Gemma4-E2B",
+   "ok": true,
+   "detail": "margin -13.873, sd 1.870"
+  },
+  {
+   "name": "model_margins covers exactly the table",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "edge share A",
+   "ok": true,
+   "detail": "scorer outputs for 'the'/'an' not recomputed here (needs the upstream scorer)"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: reverse the below-Gem-line model list",
+   "rejected": true,
+   "failed_checks": [
+    "below_gem_line membership and order"
+   ]
+  },
+  {
+   "name": "reorder: shuffle Gem Set rows",
+   "rejected": true,
+   "failed_checks": [
+    "hash gem-test.jsonl"
+   ]
+  },
+  {
+   "name": "score change: closed form +0.01",
+   "rejected": true,
+   "failed_checks": [
+    "gem_closed_form_single",
+    "mechanism z"
+   ]
+  },
+  {
+   "name": "score change: one model average in the table",
+   "rejected": true,
+   "failed_checks": [
+    "table hash matches seal",
+    "below_gem_line membership and order",
+    "margin Claude-Opus-4.7"
+   ]
+  },
+  {
+   "name": "membership change: add a model to below_paper_line",
+   "rejected": true,
+   "failed_checks": [
+    "below_paper_line membership and order"
+   ]
+  },
+  {
+   "name": "membership change: drop one Gem instance",
+   "rejected": true,
+   "failed_checks": [
+    "hash gem-test.jsonl",
+    "count gem-test.jsonl",
+    "gem_stats.n",
+    "gem_stats.mean_options",
+    "gem_stats.mean_answers"
+   ]
+  },
+  {
+   "name": "label flip: change one gold answer index",
+   "rejected": true,
+   "failed_checks": [
+    "hash gem-test.jsonl",
+    "answer_intent matches answer_index gem-test.jsonl"
+   ]
+  },
+  {
+   "name": "label flip: within_run_sd for Claude-Opus-4.7",
+   "rejected": true,
+   "failed_checks": [
+    "margin Claude-Opus-4.7"
+   ]
+  },
+  {
+   "name": "label flip: mechanism check pass",
+   "rejected": true,
+   "failed_checks": [
+    "mechanism pass label"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 1.672509287402903,
+  "all_closed_form_out_of_range_golds_unhittable": 15.139424075979965,
+  "gem_closed_form_single": 16.872509287402902,
+  "k_oracle_exact": 16.96707193515704,
+  "bernoulli_half_exact": 22.958407330332307,
+  "own_simulation_single": {
+   "mean": 16.868794326241137,
+   "se": 0.05460681267391983
+  }
+ },
+ "not_validated": [
+  "scorer outputs for '\\boxed{the}' and '\\boxed{an}' (would need the upstream scorer)",
+  "model scores in src/gem_table_scores.json against the paper (checked only against the seal)"
+ ]
+}

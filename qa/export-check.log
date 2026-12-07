@@ -1,0 +1,4 @@
+$ python3 website/tools/check_export.py "qa/exports/intentgrasp-gem-line-GPT-5.4-vs-Gemini-3-Flash.json"
+exit 0
+export check PASS
+

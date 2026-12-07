@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <title>IntentGrasp: intent understanding and its random-guess line</title>
+  <meta name="description" content="An independent check of the random-guess baseline in the IntentGrasp benchmark, computed on the All Set and on the Gem Set.">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <p class="form-id">Independent study of IntentGrasp</p>
+    <nav aria-label="Sections">
+      <a href="#paper">The paper</a>
+      <a href="#study">Our study</a>
+      <a href="#check">Model check</a>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <p id="status" class="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
+    <div id="error" class="error" hidden>
+      <p>The saved results could not be loaded. The file may be missing or damaged, or the connection dropped.</p>
+      <button id="retry" type="button">Retry</button>
+    </div>
+    <div id="app" hidden>
+      <section class="opening" aria-labelledby="question">
+        <div class="opening-text">
+          <h1 id="question">Can language models tell what a person intends? IntentGrasp sets out to measure it</h1>
+          <p class="lede">IntentGrasp, by Yuwei Yin, Chuyuan Li and Giuseppe Carenini at UBC, tests whether a model can tell what a person intends. Each question lists candidate intents, one or more of them correct, and an answer is scored by F1. To show how hard its hardest subset, the Gem Set, is, the paper compares model scores with a random guesser and reports that 17 of 20 tested models average below a random-guess baseline of 15.2%.</p>
+          <h2 class="small-head">Reproduced: the paper's line on the All Set (n = 12,909)</h2>
+          <p>The paper's random-guess formula, computed over the All Set of 12,909 instances, gives 15.18%. That rounds to the paper's 15.2%. <span class="label">Actual local execution</span></p>
+          <p class="action"><a class="button" href="#check">Check a model against the line</a></p>
+        </div>
+        <aside class="example" aria-labelledby="example-head">
+          <h2 id="example-head" class="small-head">Saved example from the paper's Gem Set table</h2>
+          <div id="example-body"></div>
+        </aside>
+      </section>
+
+      <section class="contents" aria-labelledby="contents-head">
+        <h2 id="contents-head" class="small-head">What this page separates</h2>
+        <dl class="pair-list">
+          <dt>Replicated</dt><dd>The paper's random-guess line on the All Set, from the released data and the authors' scorer.</dd>
+          <dt>Extended and measured</dt><dd>The same line computed on the Gem Set, checked by simulation through the authors' scorer, a separate validator and a clean rerun.</dd>
+          <dt>Application</dt><dd>Pick one of the 20 models from the paper's tables, see where its Gem Set average sits against both lines, compare two models and download a record that a bundled checker verifies.</dd>
+        </dl>
+      </section>
+
+      <section id="paper" aria-labelledby="paper-head">
+        <h2 id="paper-head">The paper: what IntentGrasp set out to measure</h2>
+        <p>The paper asks whether large language models understand intent, the goal behind what someone says or does. It gathers intent questions from existing datasets into one benchmark: a large All Set and a smaller Gem Set of questions that every open model got wrong on a first run. Models answer by naming option letters, and each answer is scored by F1 against the correct options, so a question with several correct intents gives partial credit.</p>
+        <p>To show how hard the Gem Set is, the paper compares model scores with a random guesser. Its appendix formula picks one option at random: with u options of which v are correct, the expected F1 is (v/u) times 2/(1+v). The paper prints this line as 15.2% and reports 17 of 20 models below it on the Gem Set.</p>
+        <h3>Reproduced on the All Set (n = 12,909)</h3>
+        <p>On the All Set the formula gives 15.18%, which rounds to the printed 15.2%. All Set questions have 8.08 options and 1.31 correct answers on average. <span class="label">Actual local execution</span></p>
+      </section>
+
+      <section id="study" aria-labelledby="study-head">
+        <h2 id="study-head">Our study: the same formula on the Gem Set (n = 470)</h2>
+        <p>The paper compares Gem Set scores with 15.2%, the value the formula takes on the All Set. The Gem Set is a different set of questions. Its instances have 7.14 options and 1.01 correct answers on average, against 8.08 and 1.31 on the All Set, and fewer options make a random pick land more often. <span class="label">Actual local execution</span></p>
+        <p>Computed on the Gem Set of 470 instances, the same formula gives 16.87%, which is 1.67 F1 points above 15.2. The two values differ because they are computed on different sets of questions. The appendix does not name the set, so we cannot tell whether using the All Set value was a deliberate choice. <span class="label">Actual local execution, separately implemented local validation</span></p>
+
+        <figure class="chart" aria-labelledby="chart-cap">
+          <div class="scroll-region" role="region" aria-label="Random-guess lines chart" tabindex="0">
+            <svg id="chart" viewBox="0 0 720 190" role="img" aria-labelledby="chart-title chart-desc">
+              <title id="chart-title">Random-guess lines in F1 percent</title>
+              <desc id="chart-desc">A scale from 15 to 17. All Set with unhittable golds 15.14, All Set 15.18, paper 15.2, Gem Set simulated 16.86, Gem Set closed form 16.87.</desc>
+            </svg>
+          </div>
+          <figcaption id="chart-cap">Random-guess lines in F1 percent, all from the appendix formula except the simulated mark. Left group: All Set (n = 12,909) and the paper's printed line. Right group: Gem Set (n = 470).</figcaption>
+          <div class="playback">
+            <button id="play" type="button">Walk through the lines</button>
+            <button id="pause" type="button" disabled>Pause</button>
+            <p id="playstate" class="playstate" aria-live="polite">Showing all lines</p>
+          </div>
+        </figure>
+
+        <h3>Mechanism check on the Gem Set (6,000 random passes)</h3>
+        <p>Feeding 6,000 random picks per instance through the authors' scorer gives 16.86%, 0.44 standard errors from the closed form. The scorer gives the F1 the formula describes. <span class="label">Actual local execution</span></p>
+        <h3>Models under each line on the Gem Set (scores from the paper's tables)</h3>
+        <p>17 of 20 models average below 15.2 on the Gem Set, and 18 of 20 average below 16.87. The extra model, Claude-Opus-4.7, sits 0.32 points under the Gem line, inside its run-to-run SD of 0.99, so it is not a firm finding. The paper's conclusion that most models score below random holds under either line. <span class="label">Actual local execution, separately implemented local validation</span></p>
+        <h3>Out-of-range gold labels in the All Set (n = 12,909)</h3>
+        <p>While validating the All Set control, we found that 49 of 12,909 rows have a gold index past the end of the option list; the Gem Set has none of 470. If those 49 golds can never be hit, the All Set line is 15.14% instead of 15.18%. The Gem Set result above does not use these rows. <span class="label">Separately implemented local validation</span></p>
+      </section>
+
+      <section id="check" aria-labelledby="check-head">
+        <h2 id="check-head">Model check: one model against both Gem Set lines</h2>
+        <p>Scores are the paper's Gem Set averages over its four answer-order runs, copied from its tables; no model was run here. A filled bubble means the average is under that line. A hatched bubble means the gap to the Gem Set line is smaller than the model's run-to-run SD.</p>
+        <div class="pickers">
+          <label for="model-a">Model<select id="model-a"></select></label>
+          <label for="model-b">Compare with<select id="model-b"></select></label>
+        </div>
+        <div class="rows stack-grid">
+          <article id="row-a" class="row" aria-live="polite"></article>
+          <article id="row-b" class="row" aria-live="polite"></article>
+        </div>
+        <p class="export-line"><button id="export" type="button">Download this comparison</button> <span id="export-note">The file carries the data hash and claim ids; <code>website/tools/check_export.py</code> verifies it.</span></p>
+      </section>
+
+      <section class="disclosures" aria-label="Details">
+        <details>
+          <summary>Methods and checks</summary>
+          <p>The closed form averages (v/u) times 2/(1+v) over every instance of a set. The simulation feeds one uniformly drawn option letter per instance to the authors' <code>compute_score</code>. A separate validator, written from the raw outputs and the protocol without importing any producer code, passed 67 of 67 checks and rejected 9 of 9 planted corruptions. <span class="label">Separately implemented local validation</span> A clean rerun matched the first run on 105 of 105 fields. <span class="label">Clean rerun</span></p>
+        </details>
+        <details>
+          <summary>Scoring rule: article stripping (Gem Set, n = 470)</summary>
+          <p>The scorer strips articles, so an answer of "the" or "an" in the answer box scores 1.0 against option A, which is an answer in 94 of 470 Gem instances (20%). We measured the rule, not its effect on any model, because no model outputs are released. <span class="label">Actual local execution</span></p>
+        </details>
+        <details>
+          <summary>Limits</summary>
+          <ul>
+            <li>No model was run; the model scores come from the paper's tables. <span class="label">Unrun</span></li>
+            <li>The Gem Set line was seen once while reading the paper, so the run is a confirmatory recomputation through a second code path, not a blind test.</li>
+            <li>We do not know whether the authors computed 15.2% in closed form or by simulation; both give 15.2 on the All Set.</li>
+            <li>The line describes a random picker. It says nothing about why models score below it. The Gem Set was built from questions every open model failed on a first run, and that selection effect is not measured here.</li>
+          </ul>
+        </details>
+        <details>
+          <summary>Evidence: every claim with its label</summary>
+          <ol id="claims" class="claims"></ol>
+        </details>
+        <details>
+          <summary>Sources and licenses</summary>
+          <ul>
+            <li>Paper: Yin, Li and Carenini, "IntentGrasp: A Comprehensive Benchmark for Intent Understanding", <a href="https://arxiv.org/abs/2605.06832">arXiv 2605.06832</a>.</li>
+            <li>Code and scorer: <a href="https://github.com/YuweiYin/IntentGrasp">github.com/YuweiYin/IntentGrasp</a> at commit a14ac360, Apache License 2.0.</li>
+            <li>Data: <a href="https://huggingface.co/datasets/yuweiyin/IntentGrasp">huggingface.co/datasets/yuweiyin/IntentGrasp</a> at revision f8d0bdf5, CC BY-NC-SA 4.0.</li>
+            <li>Design review used the unslop signs list by Damir Sokolovsky, CC BY 4.0.</li>
+          </ul>
+        </details>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <p>Built by Harsh Kashyap.</p>
+    <p>An independent study of "IntentGrasp: A Comprehensive Benchmark for Intent Understanding"; not affiliated with or endorsed by its authors.</p>
+  </footer>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

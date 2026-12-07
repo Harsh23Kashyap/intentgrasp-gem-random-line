@@ -1,0 +1,16 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["intentgrasp-gem-random-line-prefs"],
+  "steps": [
+    {"name": "choose a model", "actions": [{"select": ["#model-a", "Claude-Opus-4.7"]}], "expect": [{"text": ["#row-a", "within run-to-run spread"]}]},
+    {"name": "compare a second model", "actions": [{"select": ["#model-b", "Gemini-3.1-Pro"]}], "expect": [{"text": ["#row-b", "Above both lines"]}]},
+    {"name": "open the evidence list", "actions": [{"click": "details:nth-of-type(4) summary"}], "expect": [{"visible": "#claims li"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "export": {"trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "colorSchemes": ["dark"],
+  "minTabStops": 8
+}

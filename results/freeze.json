@@ -1,0 +1,16 @@
+{
+ "label": "protocol",
+ "sealed_at": "2026-12-02T03:51:01+0530",
+ "files": {
+  "PROTOCOL.md": "4ca169d21a90e2d34168101b54a5c77988475208f50c3bc0dbdeb8e5c336ae07",
+  "environment/pyproject.toml": "cca910ff06f9320d25bd064b424a3cebd5e96eca5e043c4b3d6bdd10c6fe199d",
+  "environment/uv.lock": "abfc3651ef8ffdf431754af51828a7c1d33a232faddcd75664fb3872b093d41e",
+  "scripts/common.py": "bba3a7238ae68ce95291c744f5555fda83cb7994367c7c6d8f6bd94d0ef8bf08",
+  "scripts/launch_primary.py": "ccb4569761f1930579c81b14f614c2ef37031ab26e9f8b8f68becccc98f0dffa",
+  "scripts/run_primary.py": "1b59b41d82d0695679ec1c5edc8fb663c5234728d853aed9e18bd752299337b1",
+  "src/gem_table_scores.json": "50425ad5b914e712127be1a2e2246ee0ebbfe8e702ab60af35408ff1c9327b12",
+  "src/random_baseline.py": "089492b40de1000da426fdde8a1fa689e110a4cfda6eeffe2c99c0cc898b70ab",
+  "src/upstream_score.py": "de1c45f120870413574f67c86726b58550876d85d0029d626dc94f99af68f209",
+  "tests/test_random_line.py": "e475712b70e891427fdf3b43bc5609b36222382de60026ab276d4e96ffb0b1ed"
+ }
+}

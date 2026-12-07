@@ -1,0 +1,18 @@
+{"pairs": [
+ {"name": "light ink on paper", "fg": "#1f1d1a", "bg": "#f6f2e8", "kind": "text"},
+ {"name": "light pencil on paper", "fg": "#57514a", "bg": "#f6f2e8", "kind": "text"},
+ {"name": "light red ink on paper", "fg": "#b0103f", "bg": "#f6f2e8", "kind": "text"},
+ {"name": "light drop-out red rules and bubbles", "fg": "#f91a5d", "bg": "#f6f2e8", "kind": "ui"},
+ {"name": "light ink on raised card", "fg": "#1f1d1a", "bg": "#fffdf7", "kind": "text"},
+ {"name": "light pencil on raised card", "fg": "#57514a", "bg": "#fffdf7", "kind": "text"},
+ {"name": "light pencil fill on card", "fg": "#57514a", "bg": "#fffdf7", "kind": "ui"},
+ {"name": "light button text", "fg": "#fffdf7", "bg": "#1f1d1a", "kind": "text"},
+ {"name": "dark ink on paper", "fg": "#ece6d8", "bg": "#1b1a17", "kind": "text"},
+ {"name": "dark pencil on paper", "fg": "#b8b0a1", "bg": "#1b1a17", "kind": "text"},
+ {"name": "dark red ink on paper", "fg": "#ff8aa3", "bg": "#1b1a17", "kind": "text"},
+ {"name": "dark drop-out red rules and bubbles", "fg": "#f91a5d", "bg": "#1b1a17", "kind": "ui"},
+ {"name": "dark ink on raised card", "fg": "#ece6d8", "bg": "#25231f", "kind": "text"},
+ {"name": "dark pencil on raised card", "fg": "#b8b0a1", "bg": "#25231f", "kind": "text"},
+ {"name": "dark pencil fill on card", "fg": "#b8b0a1", "bg": "#25231f", "kind": "ui"},
+ {"name": "dark button text", "fg": "#1b1a17", "bg": "#ece6d8", "kind": "text"}
+]}

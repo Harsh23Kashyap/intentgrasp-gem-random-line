@@ -1,0 +1,19 @@
+{
+ "file": "all-test.jsonl",
+ "stats": {
+  "n": 12909,
+  "mean_options": 8.080021690293593,
+  "mean_answers": 1.3059106050042606,
+  "share_single_answer": 0.7850336974204044,
+  "share_answer_includes_A": 0.21132543186923852
+ },
+ "closed_form_single": 15.177382089768797,
+ "simulated_single": {
+  "mean": 15.152711840023073,
+  "se": 0.06435576967499157,
+  "pass_sd": 0.2878077514752014,
+  "reps": 20,
+  "seed": 20261202
+ },
+ "simulate_seconds": 4.86
+}

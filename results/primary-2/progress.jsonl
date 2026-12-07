@@ -1,0 +1,4 @@
+{"step": "closed_form", "gem": 16.872509287402902}
+{"step": "simulate_single", "mean": 16.86309692671395, "se": 0.0216019720095867, "pass_sd": 1.6732815567673611, "reps": 6000, "seed": 7101}
+{"step": "simulate_k_oracle", "mean": 16.970478723404256, "se": 0.03759290336176078, "pass_sd": 1.6812057477695495, "reps": 2000, "seed": 7102}
+{"step": "simulate_bernoulli_half", "mean": 23.010988678579135, "se": 0.026139596681990614, "pass_sd": 1.1689983017071794, "reps": 2000, "seed": 7103}

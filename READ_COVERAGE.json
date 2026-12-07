@@ -1,0 +1,52 @@
+{
+  "paper": {
+    "title": "IntentGrasp: A Comprehensive Benchmark for Intent Understanding",
+    "version": "arXiv 2605.06832v1",
+    "url": "https://arxiv.org/abs/2605.06832",
+    "pdf_sha256": "e7710fcfc0ea05133fd4b4ceaa2a3b1928be5804ef73567e01488b998bd3f94f"
+  },
+  "depth": "express",
+  "sections_read": [
+    "Abstract",
+    "1 Introduction",
+    "3 IntentGrasp Benchmark (Stages 1 to 3, data splitting, Gem Set selection rule)",
+    "4.1 Experimental Setup (metric, option shuffling, human and random-guess baselines)",
+    "4.2 Results and Analysis (overall performance, domain and instance-type paragraphs)",
+    "Figure 2 (overall F1 bars with human and random lines), inspected as a rendered image",
+    "A.1 Statistics of evaluation sets and Table 5 (options and correct answers)",
+    "A.2 Estimated human performance",
+    "A.3 Estimated random-guess performance (formula)",
+    "Table 8 (open-source models, per shuffle) and Table 9 (proprietary models, per sample and shuffle), read from the LaTeX source",
+    "C.1 Reproducibility statement",
+    "C.2 Ethics and safeguards",
+    "C.3 Limitations and future work"
+  ],
+  "pages_total": 26,
+  "pages_read": 8,
+  "pages_skimmed": 18,
+  "pages_read_list": [1, 2, 4, 5, 6, 20, 24, 26],
+  "pages_skimmed_list": [3, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 21, 22, 23, 25],
+  "figures_total": 7,
+  "figures_inspected": ["Figure 2: Evaluation results on IntentGrasp (All Set and Gem Set)"],
+  "code": {
+    "repo": "https://github.com/YuweiYin/IntentGrasp",
+    "commit": "a14ac360a441603b330199a8bd2a0b9d107d053b",
+    "license": "Apache-2.0",
+    "files_read": [
+      {"path": "run_eval_results.py", "lines": 126},
+      {"path": "LICENSE", "lines": 30},
+      {"path": "README.md", "lines": 60}
+    ]
+  },
+  "excluded": [
+    {"path": "Section 5 IFT (pages 7 to 9) and Tables 2, 3, 12", "reason": "fine-tuning needs GPUs; not the reproduced result"},
+    {"path": "Section 2 Related Work and Table 1 (page 3)", "reason": "skimmed; not part of the reproduced result"},
+    {"path": "Figures 1, 3 to 7", "reason": "pipeline, domain, chronology and IFT plots; not the reproduced result"},
+    {"path": "run_gen_hf.py, run_gen_api.py, run_train_ift*.py, tasks/", "reason": "generation, training and dataset builders; not the code path reproduced"}
+  ],
+  "open_questions": [
+    "Which evaluation set is the 15.2% random-guess baseline computed over? Appendix A.3 says 'the evaluation set of IntentGrasp' without naming All Set or Gem Set, while the abstract compares it to Gem Set scores.",
+    "The Gem Set keeps All Set instances that every open-source model failed in its first (no-shuffle) run. How much of the open models' Gem Set deficit against random is a selection effect of that rule?",
+    "normalize_text in run_eval_results.py lowercases and strips articles, so the option letter 'A' normalizes to an empty string. Does any prediction that normalizes to empty match reference 'A' by accident?"
+  ]
+}

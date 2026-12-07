@@ -1,0 +1,447 @@
+{
+ "schema": 1,
+ "package_version": "1.0.0",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "On the 470-instance Gem Set, the paper's random-guess formula gives 16.87%, not the 15.2% the paper compares Gem Set scores with.",
+   "label": "actual local execution",
+   "display_values": [
+    "470",
+    "16.87",
+    "15.2"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The Gem Set line is 1.67 F1 points above 15.2.",
+   "label": "separately implemented local validation",
+   "display_values": [
+    "1.67",
+    "15.2"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "The same formula on the 12,909-instance All Set gives 15.18%, which rounds to the paper's 15.2%.",
+   "label": "actual local execution",
+   "display_values": [
+    "12,909",
+    "15.18",
+    "15.2"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Gem Set instances have 7.14 options and 1.01 correct answers on average, against 8.08 and 1.31 on the All Set.",
+   "label": "actual local execution",
+   "display_values": [
+    "7.14",
+    "1.01",
+    "8.08",
+    "1.31"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "Feeding 6,000 random picks per instance through the authors' scorer gives 16.86%, 0.44 standard errors from the closed form.",
+   "label": "actual local execution",
+   "display_values": [
+    "6,000",
+    "16.86",
+    "0.44"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "17 of 20 models average below 15.2 on the Gem Set, and 18 of 20 average below 16.87.",
+   "label": "actual local execution",
+   "display_values": [
+    "17",
+    "20",
+    "15.2",
+    "18",
+    "16.87"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "The extra model, Claude-Opus-4.7, sits 0.32 points under the Gem line, inside its run-to-run SD of 0.99, so it is not a firm finding.",
+   "label": "separately implemented local validation",
+   "display_values": [
+    "0.32",
+    "0.99"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "The scorer strips articles, so \\boxed{the} and \\boxed{an} both score 1.0 against option A, which is an answer in 94 of 470 Gem instances (20%).",
+   "label": "actual local execution",
+   "display_values": [
+    "1.0",
+    "94",
+    "470",
+    "20"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "In the All Set, 49 of 12,909 rows have a gold index past the option list; the Gem Set has none of 470.",
+   "label": "separately implemented local validation",
+   "display_values": [
+    "49",
+    "12,909",
+    "470"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "If those 49 golds can never be hit, the All Set line is 15.14% instead of 15.18%.",
+   "label": "separately implemented local validation",
+   "display_values": [
+    "49",
+    "15.14",
+    "15.18"
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "A separate validator passed 67 of 67 checks and rejected 9 of 9 planted corruptions.",
+   "label": "separately implemented local validation",
+   "display_values": [
+    "67",
+    "9"
+   ]
+  },
+  {
+   "id": "C12",
+   "text": "A clean rerun matched the first run on 105 of 105 fields.",
+   "label": "clean rerun",
+   "display_values": [
+    "105"
+   ]
+  },
+  {
+   "id": "C13",
+   "text": "No model was run; the model scores come from the paper's tables.",
+   "label": "unrun",
+   "display_values": []
+  }
+ ],
+ "lines": {
+  "paper": 15.2,
+  "gem_closed_form": 16.8725,
+  "gem_simulated": 16.8631,
+  "all_closed_form": 15.1774,
+  "all_unhittable_golds": 15.1394
+ },
+ "run_names": [
+  "no shuffle",
+  "shuffle-7",
+  "shuffle-42",
+  "shuffle-365"
+ ],
+ "models": [
+  {
+   "name": "GPT-5.4",
+   "gem_avg": 11.71,
+   "runs": [
+    10.79,
+    11.4,
+    12.75,
+    11.89
+   ],
+   "margin_vs_gem_line": -5.1625,
+   "run_sd": 0.8279,
+   "within_run_spread": false,
+   "under_paper_line": true,
+   "under_gem_line": true
+  },
+  {
+   "name": "GPT-5.4-mini",
+   "gem_avg": 7.08,
+   "runs": [
+    6.17,
+    6.7,
+    6.88,
+    8.55
+   ],
+   "margin_vs_gem_line": -9.7925,
+   "run_sd": 1.0285,
+   "within_run_spread": false,
+   "under_paper_line": true,
+   "under_gem_line": true
+  },
+  {
+   "name": "GPT-5.4-nano",
+   "gem_avg": 8.68,
+   "runs": [
+    8.63,
+    8.62,
+    8.98,
+    8.47
+   ],
+   "margin_vs_gem_line": -8.1925,
+   "run_sd": 0.2161,
+   "within_run_spread": false,
+   "under_paper_line": true,
+   "under_gem_line": true
+  },
+  {
+   "name": "Gemini-3.1-Pro",
+   "gem_avg": 21.51,
+   "runs": [
+    21.54,
+    22.14,
+    21.84,
+    20.51
+   ],
+   "margin_vs_gem_line": 4.6375,
+   "run_sd": 0.7087,
+   "within_run_spread": false,
+   "under_paper_line": false,
+   "under_gem_line": false
+  },
+  {
+   "name": "Gemini-3-Flash",
+   "gem_avg": 24.67,
+   "runs": [
+    24.99,
+    24.98,
+    24.95,
+    23.75
+   ],
+   "margin_vs_gem_line": 7.7975,
+   "run_sd": 0.6119,
+   "within_run_spread": false,
+   "under_paper_line": false,
+   "under_gem_line": false
+  },
+  {
+   "name": "Gemini-3.1-Flash-Lite",
+   "gem_avg": 11.77,
+   "runs": [
+    11.66,
+    11.62,
+    12.12,
+    11.67
+   ],
+   "margin_vs_gem_line": -5.1025,
+   "run_sd": 0.236,
+   "within_run_spread": false,
+   "under_paper_line": true,
+   "under_gem_line": true
+  },
+  {
+   "name": "Claude-Opus-4.7",
+   "gem_avg": 16.55,
+   "runs": [
+    16.23,
+    16.14,
+    18.01,
+    15.81
+   ],
+   "margin_vs_gem_line": -0.3225,
+   "run_sd": 0.9916,
+   "within_run_spread": true,
+   "under_paper_line": false,
+   "under_gem_line": true
+  },
+  {
+   "name": "Claude-Sonnet-4.6",
+   "gem_avg": 10.91,
+   "runs": [
+    7.66,
+    11.84,
+    12.38,
+    11.74
+   ],
+   "margin_vs_gem_line": -5.9625,
+   "run_sd": 2.1815,
+   "within_run_spread": false,
+   "under_paper_line": true,
+   "under_gem_line": true
+  },
+  {
+   "name": "Claude-Haiku-4.5",
+   "gem_avg": 5.76,
+   "runs": [
+    4.54,
+    5.4,
+    7.23,
+    5.85
+   ],
+   "margin_vs_gem_line": -11.1125,
+   "run_sd": 1.1235,
+   "within_run_spread": false,
+   "under_paper_line": true,
+   "under_gem_line": true
+  },
+  {
+   "name": "Llama3-70B",
+   "gem_avg": 4.1,
+   "runs": [
+    0.0,
+    5.95,
+    5.17,
+    5.26
+   ],
+   "margin_vs_gem_line": -12.7725,
+   "run_sd": 2.7521,
+   "within_run_spread": false,
+   "under_paper_line": true,
+   "under_gem_line": true
+  },
+  {
+   "name": "Llama3-8B",
+   "gem_avg": 4.24,
+   "runs": [
+    3.33,
+    4.33,
+    4.15,
+    5.14
+   ],
+   "margin_vs_gem_line": -12.6325,
+   "run_sd": 0.7426,
+   "within_run_spread": false,
+   "under_paper_line": true,
+   "under_gem_line": true
+  },
+  {
+   "name": "Llama3-3B",
+   "gem_avg": 4.18,
+   "runs": [
+    2.98,
+    5.39,
+    3.3,
+    5.04
+   ],
+   "margin_vs_gem_line": -12.6925,
+   "run_sd": 1.2135,
+   "within_run_spread": false,
+   "under_paper_line": true,
+   "under_gem_line": true
+  },
+  {
+   "name": "Qwen3-32B",
+   "gem_avg": 3.83,
+   "runs": [
+    1.28,
+    5.69,
+    3.83,
+    4.5
+   ],
+   "margin_vs_gem_line": -13.0425,
+   "run_sd": 1.8629,
+   "within_run_spread": false,
+   "under_paper_line": true,
+   "under_gem_line": true
+  },
+  {
+   "name": "Qwen3-8B",
+   "gem_avg": 6.56,
+   "runs": [
+    3.89,
+    7.16,
+    6.3,
+    8.89
+   ],
+   "margin_vs_gem_line": -10.3125,
+   "run_sd": 2.0805,
+   "within_run_spread": false,
+   "under_paper_line": true,
+   "under_gem_line": true
+  },
+  {
+   "name": "Qwen3-4B",
+   "gem_avg": 6.13,
+   "runs": [
+    4.4,
+    6.29,
+    6.56,
+    7.28
+   ],
+   "margin_vs_gem_line": -10.7425,
+   "run_sd": 1.2283,
+   "within_run_spread": false,
+   "under_paper_line": true,
+   "under_gem_line": true
+  },
+  {
+   "name": "Olmo3-32B",
+   "gem_avg": 3.76,
+   "runs": [
+    0.43,
+    6.15,
+    4.0,
+    4.45
+   ],
+   "margin_vs_gem_line": -13.1125,
+   "run_sd": 2.4038,
+   "within_run_spread": false,
+   "under_paper_line": true,
+   "under_gem_line": true
+  },
+  {
+   "name": "Olmo3-7B",
+   "gem_avg": 5.36,
+   "runs": [
+    0.21,
+    8.38,
+    6.81,
+    6.03
+   ],
+   "margin_vs_gem_line": -11.5125,
+   "run_sd": 3.5681,
+   "within_run_spread": false,
+   "under_paper_line": true,
+   "under_gem_line": true
+  },
+  {
+   "name": "Gemma4-31B",
+   "gem_avg": 2.95,
+   "runs": [
+    0.5,
+    3.75,
+    3.54,
+    3.99
+   ],
+   "margin_vs_gem_line": -13.9225,
+   "run_sd": 1.6403,
+   "within_run_spread": false,
+   "under_paper_line": true,
+   "under_gem_line": true
+  },
+  {
+   "name": "Gemma4-E4B",
+   "gem_avg": 2.75,
+   "runs": [
+    0.71,
+    4.82,
+    2.73,
+    2.73
+   ],
+   "margin_vs_gem_line": -14.1225,
+   "run_sd": 1.678,
+   "within_run_spread": false,
+   "under_paper_line": true,
+   "under_gem_line": true
+  },
+  {
+   "name": "Gemma4-E2B",
+   "gem_avg": 3.0,
+   "runs": [
+    0.25,
+    4.36,
+    3.44,
+    3.94
+   ],
+   "margin_vs_gem_line": -13.8725,
+   "run_sd": 1.8699,
+   "within_run_spread": false,
+   "under_paper_line": true,
+   "under_gem_line": true
+  }
+ ],
+ "data_sha256": "1769a0f84284a0d041b8c11287997f7185866d5e3fbd9c4db95bbfde112fb88a"
+}

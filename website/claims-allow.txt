@@ -1,0 +1,9 @@
+# Structural numbers that are not results
+# 1 and 2: constants in the printed formula (v/u) times 2/(1+v)
+1
+2
+# arXiv identifier of the paper
+2605.06832
+# license versions: Apache License 2.0, CC BY-NC-SA 4.0, CC BY 4.0
+2.0
+4.0

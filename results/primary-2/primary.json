@@ -1,0 +1,355 @@
+{
+ "gem_stats": {
+  "n": 470,
+  "mean_options": 7.14468085106383,
+  "mean_answers": 1.0085106382978724,
+  "share_single_answer": 0.9914893617021276,
+  "share_answer_includes_A": 0.2
+ },
+ "all_stats": {
+  "n": 12909,
+  "mean_options": 8.080021690293593,
+  "mean_answers": 1.3059106050042606,
+  "share_single_answer": 0.7850336974204044,
+  "share_answer_includes_A": 0.21132543186923852
+ },
+ "gem_closed_form_single": 16.872509287402902,
+ "all_closed_form_single": 15.177382089768797,
+ "primary_difference_vs_paper_line": 1.672509287402903,
+ "single_answer_mean_inverse_options": {
+  "gem": 16.826589004700594,
+  "all": 14.963771180467448
+ },
+ "gem_simulated": {
+  "single": {
+   "mean": 16.86309692671395,
+   "se": 0.0216019720095867,
+   "pass_sd": 1.6732815567673611,
+   "reps": 6000,
+   "seed": 7101
+  },
+  "k_oracle": {
+   "mean": 16.970478723404256,
+   "se": 0.03759290336176078,
+   "pass_sd": 1.6812057477695495,
+   "reps": 2000,
+   "seed": 7102
+  },
+  "bernoulli_half": {
+   "mean": 23.010988678579135,
+   "se": 0.026139596681990614,
+   "pass_sd": 1.1689983017071794,
+   "reps": 2000,
+   "seed": 7103
+  }
+ },
+ "mechanism_check": {
+  "z_simulated_minus_closed": -0.4357176597013781,
+  "pass": true
+ },
+ "below_paper_line": {
+  "avg": [
+   "Claude-Haiku-4.5",
+   "Claude-Sonnet-4.6",
+   "GPT-5.4",
+   "GPT-5.4-mini",
+   "GPT-5.4-nano",
+   "Gemini-3.1-Flash-Lite",
+   "Gemma4-31B",
+   "Gemma4-E2B",
+   "Gemma4-E4B",
+   "Llama3-3B",
+   "Llama3-70B",
+   "Llama3-8B",
+   "Olmo3-32B",
+   "Olmo3-7B",
+   "Qwen3-32B",
+   "Qwen3-4B",
+   "Qwen3-8B"
+  ],
+  "no shuffle": [
+   "Claude-Haiku-4.5",
+   "Claude-Sonnet-4.6",
+   "GPT-5.4",
+   "GPT-5.4-mini",
+   "GPT-5.4-nano",
+   "Gemini-3.1-Flash-Lite",
+   "Gemma4-31B",
+   "Gemma4-E2B",
+   "Gemma4-E4B",
+   "Llama3-3B",
+   "Llama3-70B",
+   "Llama3-8B",
+   "Olmo3-32B",
+   "Olmo3-7B",
+   "Qwen3-32B",
+   "Qwen3-4B",
+   "Qwen3-8B"
+  ],
+  "shuffle-7": [
+   "Claude-Haiku-4.5",
+   "Claude-Sonnet-4.6",
+   "GPT-5.4",
+   "GPT-5.4-mini",
+   "GPT-5.4-nano",
+   "Gemini-3.1-Flash-Lite",
+   "Gemma4-31B",
+   "Gemma4-E2B",
+   "Gemma4-E4B",
+   "Llama3-3B",
+   "Llama3-70B",
+   "Llama3-8B",
+   "Olmo3-32B",
+   "Olmo3-7B",
+   "Qwen3-32B",
+   "Qwen3-4B",
+   "Qwen3-8B"
+  ],
+  "shuffle-42": [
+   "Claude-Haiku-4.5",
+   "Claude-Sonnet-4.6",
+   "GPT-5.4",
+   "GPT-5.4-mini",
+   "GPT-5.4-nano",
+   "Gemini-3.1-Flash-Lite",
+   "Gemma4-31B",
+   "Gemma4-E2B",
+   "Gemma4-E4B",
+   "Llama3-3B",
+   "Llama3-70B",
+   "Llama3-8B",
+   "Olmo3-32B",
+   "Olmo3-7B",
+   "Qwen3-32B",
+   "Qwen3-4B",
+   "Qwen3-8B"
+  ],
+  "shuffle-365": [
+   "Claude-Haiku-4.5",
+   "Claude-Sonnet-4.6",
+   "GPT-5.4",
+   "GPT-5.4-mini",
+   "GPT-5.4-nano",
+   "Gemini-3.1-Flash-Lite",
+   "Gemma4-31B",
+   "Gemma4-E2B",
+   "Gemma4-E4B",
+   "Llama3-3B",
+   "Llama3-70B",
+   "Llama3-8B",
+   "Olmo3-32B",
+   "Olmo3-7B",
+   "Qwen3-32B",
+   "Qwen3-4B",
+   "Qwen3-8B"
+  ]
+ },
+ "below_gem_line": {
+  "avg": [
+   "Claude-Haiku-4.5",
+   "Claude-Opus-4.7",
+   "Claude-Sonnet-4.6",
+   "GPT-5.4",
+   "GPT-5.4-mini",
+   "GPT-5.4-nano",
+   "Gemini-3.1-Flash-Lite",
+   "Gemma4-31B",
+   "Gemma4-E2B",
+   "Gemma4-E4B",
+   "Llama3-3B",
+   "Llama3-70B",
+   "Llama3-8B",
+   "Olmo3-32B",
+   "Olmo3-7B",
+   "Qwen3-32B",
+   "Qwen3-4B",
+   "Qwen3-8B"
+  ],
+  "no shuffle": [
+   "Claude-Haiku-4.5",
+   "Claude-Opus-4.7",
+   "Claude-Sonnet-4.6",
+   "GPT-5.4",
+   "GPT-5.4-mini",
+   "GPT-5.4-nano",
+   "Gemini-3.1-Flash-Lite",
+   "Gemma4-31B",
+   "Gemma4-E2B",
+   "Gemma4-E4B",
+   "Llama3-3B",
+   "Llama3-70B",
+   "Llama3-8B",
+   "Olmo3-32B",
+   "Olmo3-7B",
+   "Qwen3-32B",
+   "Qwen3-4B",
+   "Qwen3-8B"
+  ],
+  "shuffle-7": [
+   "Claude-Haiku-4.5",
+   "Claude-Opus-4.7",
+   "Claude-Sonnet-4.6",
+   "GPT-5.4",
+   "GPT-5.4-mini",
+   "GPT-5.4-nano",
+   "Gemini-3.1-Flash-Lite",
+   "Gemma4-31B",
+   "Gemma4-E2B",
+   "Gemma4-E4B",
+   "Llama3-3B",
+   "Llama3-70B",
+   "Llama3-8B",
+   "Olmo3-32B",
+   "Olmo3-7B",
+   "Qwen3-32B",
+   "Qwen3-4B",
+   "Qwen3-8B"
+  ],
+  "shuffle-42": [
+   "Claude-Haiku-4.5",
+   "Claude-Sonnet-4.6",
+   "GPT-5.4",
+   "GPT-5.4-mini",
+   "GPT-5.4-nano",
+   "Gemini-3.1-Flash-Lite",
+   "Gemma4-31B",
+   "Gemma4-E2B",
+   "Gemma4-E4B",
+   "Llama3-3B",
+   "Llama3-70B",
+   "Llama3-8B",
+   "Olmo3-32B",
+   "Olmo3-7B",
+   "Qwen3-32B",
+   "Qwen3-4B",
+   "Qwen3-8B"
+  ],
+  "shuffle-365": [
+   "Claude-Haiku-4.5",
+   "Claude-Opus-4.7",
+   "Claude-Sonnet-4.6",
+   "GPT-5.4",
+   "GPT-5.4-mini",
+   "GPT-5.4-nano",
+   "Gemini-3.1-Flash-Lite",
+   "Gemma4-31B",
+   "Gemma4-E2B",
+   "Gemma4-E4B",
+   "Llama3-3B",
+   "Llama3-70B",
+   "Llama3-8B",
+   "Olmo3-32B",
+   "Olmo3-7B",
+   "Qwen3-32B",
+   "Qwen3-4B",
+   "Qwen3-8B"
+  ]
+ },
+ "model_margins": {
+  "GPT-5.4": {
+   "avg_minus_line": -5.1625092874029015,
+   "run_sd": 0.8279442412787634,
+   "within_run_sd": false
+  },
+  "GPT-5.4-mini": {
+   "avg_minus_line": -9.792509287402902,
+   "run_sd": 1.0284778396575531,
+   "within_run_sd": false
+  },
+  "GPT-5.4-nano": {
+   "avg_minus_line": -8.192509287402903,
+   "run_sd": 0.21610182784974308,
+   "within_run_sd": false
+  },
+  "Gemini-3.1-Pro": {
+   "avg_minus_line": 4.637490712597099,
+   "run_sd": 0.7086783473480752,
+   "within_run_sd": false
+  },
+  "Gemini-3-Flash": {
+   "avg_minus_line": 7.797490712597099,
+   "run_sd": 0.6119027700541971,
+   "within_run_sd": false
+  },
+  "Gemini-3.1-Flash-Lite": {
+   "avg_minus_line": -5.102509287402903,
+   "run_sd": 0.23599081903045838,
+   "within_run_sd": false
+  },
+  "Claude-Opus-4.7": {
+   "avg_minus_line": -0.32250928740290163,
+   "run_sd": 0.9915770267609073,
+   "within_run_sd": true
+  },
+  "Claude-Sonnet-4.6": {
+   "avg_minus_line": -5.962509287402902,
+   "run_sd": 2.1815208762084617,
+   "within_run_sd": false
+  },
+  "Claude-Haiku-4.5": {
+   "avg_minus_line": -11.112509287402903,
+   "run_sd": 1.1235212503553282,
+   "within_run_sd": false
+  },
+  "Llama3-70B": {
+   "avg_minus_line": -12.772509287402903,
+   "run_sd": 2.7521446182931597,
+   "within_run_sd": false
+  },
+  "Llama3-8B": {
+   "avg_minus_line": -12.632509287402902,
+   "run_sd": 0.7425799620242926,
+   "within_run_sd": false
+  },
+  "Llama3-3B": {
+   "avg_minus_line": -12.692509287402903,
+   "run_sd": 1.2135450822555653,
+   "within_run_sd": false
+  },
+  "Qwen3-32B": {
+   "avg_minus_line": -13.042509287402902,
+   "run_sd": 1.8628741234984183,
+   "within_run_sd": false
+  },
+  "Qwen3-8B": {
+   "avg_minus_line": -10.312509287402904,
+   "run_sd": 2.080496735557801,
+   "within_run_sd": false
+  },
+  "Qwen3-4B": {
+   "avg_minus_line": -10.742509287402903,
+   "run_sd": 1.2282609657560561,
+   "within_run_sd": false
+  },
+  "Olmo3-32B": {
+   "avg_minus_line": -13.112509287402903,
+   "run_sd": 2.403793876354626,
+   "within_run_sd": false
+  },
+  "Olmo3-7B": {
+   "avg_minus_line": -11.512509287402903,
+   "run_sd": 3.56811224599227,
+   "within_run_sd": false
+  },
+  "Gemma4-31B": {
+   "avg_minus_line": -13.922509287402903,
+   "run_sd": 1.6403353315709566,
+   "within_run_sd": false
+  },
+  "Gemma4-E4B": {
+   "avg_minus_line": -14.122509287402902,
+   "run_sd": 1.678022149238005,
+   "within_run_sd": false
+  },
+  "Gemma4-E2B": {
+   "avg_minus_line": -13.872509287402902,
+   "run_sd": 1.8698729903391835,
+   "within_run_sd": false
+  }
+ },
+ "normalization_edge": {
+  "the_scores_as_A": 1.0,
+  "an_scores_as_A": 1.0,
+  "gem_share_answer_includes_A": 0.2
+ }
+}
